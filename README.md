@@ -1,9 +1,10 @@
 # Aurora — mises à jour
 
-> **Aurora 2.5.0 (27 novembre 2026)** : **Aurora voit Aurora Backup**. Dans l'onglet Santé, « Es-tu protégé ? » dit ta
-> dernière sauvegarde, sur quel disque, et si elle est en retard. Et le texte à 150 % tient partout.
+> **Aurora 2.6.0 (19 décembre 2026)** : **Aurora voit ton téléphone, et qui va sur Internet**. Branché en USB, ton
+> téléphone apparaît dans le panneau Disques ; « Applications », dans le panneau Réseau, montre chaque programme qui parle
+> à Internet. Et la barre de l'overlay tient sur l'écran.
 >
-> Depuis la 2.4.0 : un dossier entier, d'un PC à l'autre. Depuis la 2.3.0 : Aura sort d'Aurora. Depuis la 2.2.0 : Aurora s'adapte à toi. Depuis la 2.1.0 : Aurora répond à tes questions. Depuis la 2.0.0 : l'essai de stabilité, le temps d'image et Aura. Depuis la 1.0.14 : la batterie de ton casque. Depuis la 1.0.13 : la grande revue. Depuis la 1.0.12 : des
+> Depuis la 2.5.0 : Aurora voit Aurora Backup. Depuis la 2.4.0 : un dossier entier, d'un PC à l'autre. Depuis la 2.3.0 : Aura sort d'Aurora. Depuis la 2.2.0 : Aurora s'adapte à toi. Depuis la 2.1.0 : Aurora répond à tes questions. Depuis la 2.0.0 : l'essai de stabilité, le temps d'image et Aura. Depuis la 1.0.14 : la batterie de ton casque. Depuis la 1.0.13 : la grande revue. Depuis la 1.0.12 : des
 > ventilateurs qui ne disparaissent plus. Depuis la 1.0.11 : les fichiers en double, en toute sécurité.
 > Le site : **https://auroraapp.ca**
 

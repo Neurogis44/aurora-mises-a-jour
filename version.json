@@ -1,4 +1,48 @@
 {
-  "version": "2.7.0",
-  "page": "https://auroraapp.ca/aurora/"
+  "date": "2026-12-26",
+  "installeur": {
+    "sha256": "f719c787eff9f5f1846fbac589c1fa0693ee35b28ffcced2cf436142995d8467",
+    "taille": 44977472,
+    "url": "https://github.com/Neurogis44/aurora-mises-a-jour/releases/download/v2.8.0/Aurora-Setup-2.8.0-maj.exe"
+  },
+  "nouveautes": {
+    "en": [
+      {
+        "texte": "Aurora downloads, checks and installs.",
+        "titre": "One-click updates"
+      },
+      {
+        "texte": "“Check now”, in Settings.",
+        "titre": "Check whenever you like"
+      },
+      {
+        "texte": "a doubtful file is never installed.",
+        "titre": "A better protected installer"
+      },
+      {
+        "texte": "closed with its X, Aurora reopens there.",
+        "titre": "Always the overview"
+      }
+    ],
+    "fr": [
+      {
+        "texte": "Aurora télécharge, vérifie et installe.",
+        "titre": "La mise à jour d'un clic"
+      },
+      {
+        "texte": "« Vérifier maintenant », dans les Réglages.",
+        "titre": "Vérifie quand tu veux"
+      },
+      {
+        "texte": "un fichier douteux n'est jamais installé.",
+        "titre": "Un installeur mieux protégé"
+      },
+      {
+        "texte": "fermée par sa croix, Aurora s'y rouvre.",
+        "titre": "Toujours la vue d'ensemble"
+      }
+    ]
+  },
+  "page": "https://auroraapp.ca/aurora/",
+  "version": "2.8.0"
 }

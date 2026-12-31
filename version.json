@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-30",
   "installeur": {
-    "sha256": "f719c787eff9f5f1846fbac589c1fa0693ee35b28ffcced2cf436142995d8467",
-    "taille": 44977472,
-    "url": "https://github.com/Neurogis44/aurora-mises-a-jour/releases/download/v2.8.0/Aurora-Setup-2.8.0-maj.exe"
+    "sha256": "07fdee552d1f500b9d8bf98e311b0348157c51f816fe368c9bbe9fed65d73218",
+    "taille": 45028824,
+    "url": "https://github.com/Neurogis44/aurora-mises-a-jour/releases/download/v2.9.0/Aurora-Setup-2.9.0-maj.exe"
   },
   "nouveautes": {
     "en": [
       {
-        "texte": "Aurora downloads, checks and installs.",
-        "titre": "One-click updates"
+        "texte": "your PC's sound, set from Aurora.",
+        "titre": "Aurora Equalizer, under your volume"
       },
       {
-        "texte": "“Check now”, in Settings.",
-        "titre": "Check whenever you like"
+        "texte": "Aurora Equalizer has its spot.",
+        "titre": "Four apps in the family"
       },
       {
-        "texte": "a doubtful file is never installed.",
-        "titre": "A better protected installer"
+        "texte": "Crave, TikTok, Apple TV and more.",
+        "titre": "Your services by their real names"
       },
       {
-        "texte": "closed with its X, Aurora reopens there.",
-        "titre": "Always the overview"
+        "texte": "a fake update is refused.",
+        "titre": "A better protected Aurora"
       }
     ],
     "fr": [
       {
-        "texte": "Aurora télécharge, vérifie et installe.",
-        "titre": "La mise à jour d'un clic"
+        "texte": "le son de ton PC, réglé dans Aurora.",
+        "titre": "Aurora Equalizer, sous ton volume"
       },
       {
-        "texte": "« Vérifier maintenant », dans les Réglages.",
-        "titre": "Vérifie quand tu veux"
+        "texte": "Aurora Equalizer y a sa case.",
+        "titre": "Quatre applications dans la famille"
       },
       {
-        "texte": "un fichier douteux n'est jamais installé.",
-        "titre": "Un installeur mieux protégé"
+        "texte": "Crave, TikTok, Apple TV et d'autres.",
+        "titre": "Tes services par leur vrai nom"
       },
       {
-        "texte": "fermée par sa croix, Aurora s'y rouvre.",
-        "titre": "Toujours la vue d'ensemble"
+        "texte": "une fausse mise à jour est refusée.",
+        "titre": "Aurora mieux protégée"
       }
     ]
   },
   "page": "https://auroraapp.ca/aurora/",
-  "version": "2.8.0"
+  "version": "2.9.0"
 }

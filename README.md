@@ -1,10 +1,10 @@
 # Aurora — mises à jour
 
-> **Aurora 2.8.0 (26 décembre 2026)** : **tes prochaines mises à jour, d'un seul clic**. « Installer » télécharge la nouvelle
-> version, vérifie qu'elle vient bien d'Aurora, l'installe et rouvre Aurora. Pour passer à la 2.8.0, c'est encore par le
-> site, une dernière fois.
+> **Aurora 2.9.0 (30 décembre 2026)** : **le son de ton PC, sans quitter Aurora**. Si tu as Aurora Equalizer, ma nouvelle
+> application gratuite pour Windows 11, le panneau Multimédia l'allume, l'éteint et change l'ambiance. Aurora est aussi mieux
+> protégée : je te conseille cette version. Si tu as la 2.8.0, un clic sur « Installer » suffit.
 >
-> Depuis la 2.7.0 : la vitesse de ta mémoire et les fréquences de tes écrans, et une faille de sécurité corrigée. Depuis la 2.6.0 : Aurora voit ton téléphone, et qui va sur Internet. Depuis la 2.5.0 : Aurora voit Aurora Backup. Depuis la 2.4.0 : un dossier entier, d'un PC à l'autre. Depuis la 2.3.0 : Aura sort d'Aurora. Depuis la 2.2.0 : Aurora s'adapte à toi. Depuis la 2.1.0 : Aurora répond à tes questions. Depuis la 2.0.0 : l'essai de stabilité, le temps d'image et Aura. Depuis la 1.0.14 : la batterie de ton casque. Depuis la 1.0.13 : la grande revue. Depuis la 1.0.12 : des
+> Depuis la 2.8.0 : les mises à jour d'un seul clic. Depuis la 2.7.0 : la vitesse de ta mémoire et les fréquences de tes écrans, et une faille de sécurité corrigée. Depuis la 2.6.0 : Aurora voit ton téléphone, et qui va sur Internet. Depuis la 2.5.0 : Aurora voit Aurora Backup. Depuis la 2.4.0 : un dossier entier, d'un PC à l'autre. Depuis la 2.3.0 : Aura sort d'Aurora. Depuis la 2.2.0 : Aurora s'adapte à toi. Depuis la 2.1.0 : Aurora répond à tes questions. Depuis la 2.0.0 : l'essai de stabilité, le temps d'image et Aura. Depuis la 1.0.14 : la batterie de ton casque. Depuis la 1.0.13 : la grande revue. Depuis la 1.0.12 : des
 > ventilateurs qui ne disparaissent plus. Depuis la 1.0.11 : les fichiers en double, en toute sécurité.
 > Le site : **https://auroraapp.ca**
 

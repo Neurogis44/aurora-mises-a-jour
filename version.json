@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "installeur": {
-    "sha256": "07fdee552d1f500b9d8bf98e311b0348157c51f816fe368c9bbe9fed65d73218",
-    "taille": 45028824,
-    "url": "https://github.com/Neurogis44/aurora-mises-a-jour/releases/download/v2.9.0/Aurora-Setup-2.9.0-maj.exe"
+    "sha256": "0ba090d808ef16a3fd0ca008b278ffecb6c7725740a4f7975ceb134d08f23c0c",
+    "taille": 45022336,
+    "url": "https://github.com/Neurogis44/aurora-mises-a-jour/releases/download/v2.9.2/Aurora-Setup-2.9.2-maj.exe"
   },
   "nouveautes": {
     "en": [
       {
-        "texte": "your PC's sound, set from Aurora.",
-        "titre": "Aurora Equalizer, under your volume"
+        "texte": "if the installer stops, Aurora tells you.",
+        "titre": "Safer updates"
       },
       {
-        "texte": "Aurora Equalizer has its spot.",
-        "titre": "Four apps in the family"
+        "texte": "turned off and back on, without waiting.",
+        "titre": "The Equalizer answers right away"
       },
       {
-        "texte": "Crave, TikTok, Apple TV and more.",
-        "titre": "Your services by their real names"
+        "texte": "their speed, soon on your screens.",
+        "titre": "Your fans, for Aurora Display"
       },
       {
-        "texte": "a fake update is refused.",
+        "texte": "Aurora and its installer, closely reviewed.",
         "titre": "A better protected Aurora"
       }
     ],
     "fr": [
       {
-        "texte": "le son de ton PC, réglé dans Aurora.",
-        "titre": "Aurora Equalizer, sous ton volume"
+        "texte": "si l'installeur s'arrête, Aurora te le dit.",
+        "titre": "Des mises à jour plus sûres"
       },
       {
-        "texte": "Aurora Equalizer y a sa case.",
-        "titre": "Quatre applications dans la famille"
+        "texte": "éteint puis rallumé, sans attendre.",
+        "titre": "L'Equalizer répond tout de suite"
       },
       {
-        "texte": "Crave, TikTok, Apple TV et d'autres.",
-        "titre": "Tes services par leur vrai nom"
+        "texte": "leur vitesse, bientôt sur tes écrans.",
+        "titre": "Tes ventilateurs, pour Aurora Display"
       },
       {
-        "texte": "une fausse mise à jour est refusée.",
+        "texte": "elle et son installeur, relus de près.",
         "titre": "Aurora mieux protégée"
       }
     ]
   },
   "page": "https://auroraapp.ca/aurora/",
-  "version": "2.9.0"
+  "version": "2.9.2"
 }
